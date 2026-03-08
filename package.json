@@ -1,6 +1,6 @@
 {
 	"name": "svileo",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "An opinionated, physics-based toast notification library for Svelte 5 — a port of Sileo (React) by @hiaaryan.",
 	"license": "MIT",
 	"author": "Elyas Asmad",
@@ -79,8 +79,5 @@
 		"typescript": "^5.9.3",
 		"typescript-eslint": "^8.54.0",
 		"vite": "^7.3.1"
-	},
-	"dependencies": {
-		"@fontsource-variable/inter": "^5.2.8"
 	}
 }
