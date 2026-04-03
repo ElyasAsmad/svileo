@@ -1,6 +1,10 @@
 <div align="center">
   <h1>Svileo</h1>
   <p>An opinionated, physics-based toast notification library for <strong>Svelte 5</strong> — a port of <a href="https://github.com/hiaaryan/sileo">Sileo</a> (React) by <a href="https://github.com/hiaaryan">@hiaaryan</a>.</p>
+
+  <a href="https://svileo.elyasasmad.com/docs">Docs</a>
+  <a href="https://svileo.elyasasmad.com">Playground</a>
+
   <video src="https://github.com/user-attachments/assets/904d8085-5278-44f5-8fb0-9b49d362d3ba"></video>
 </div>
 
